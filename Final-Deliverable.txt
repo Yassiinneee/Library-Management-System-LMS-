@@ -1,0 +1,21 @@
+Final Deliverable Structure
+
+For submission, I organize my report as:
+
+-Introduction
+-Requirement Analysis
+-Actors and Use Cases
+-System Architecture
+-OOA (Classes Identification)
+-UML Class Diagram
+-Use Case Diagram
+-Sequence Diagram (Borrow Book)
+-Sequence Diagram (Return Book)
+-State Diagram (Book)
+-Data Model (ER Diagram)
+-Functional Model
+-Behavioral Model
+-JavaScript Implementation Example
+-Conclusion
+
+-This structure is professional, follows OOA methodology.

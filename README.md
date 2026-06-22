@@ -87,19 +87,16 @@ LibraryManagementSystem/
 ├── Library.js
 ├── app.js
 │
-├── diagrams/
-│   ├── ClassDiagram.png
-│   ├── UseCaseDiagram.png
-│   ├── SequenceBorrow.png
-│   ├── SequenceReturn.png
-│   └── StateDiagram.png
+├
+│── ClassDiagram.png
+│── UseCaseDiagram.png
+│── SequenceBorrow.png
+│── SequenceReturn.png
+│── StateDiagram.png
 │
-├── docs/
-│   └── Final_Report.pdf
+├── Final-Report.pdf
 │
 ├── README.md
-│
-└── package.json
 ```
 
 ---
